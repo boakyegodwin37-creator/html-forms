@@ -9,13 +9,7 @@ body {
     min-height: 100vh;
 }
 
-form {
-    width: 400px;
-    padding: 20px;
-    background-color: white;
-    border-radius: 10px;
-    box-shadow: 0 0 10px gray;
-}
+
 
 label {
     display: block;
@@ -60,4 +54,27 @@ button:hover {
 
 h1{
     text-align: center;
+}
+
+
+fieldset {
+border: 2px solid #1b4965;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+legend {
+padding: 0 8px;
+font-weight: bold;
+color: #1b4965;
+}
+
+
+form {
+margin: 40px 0;
+    width: 400px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    margin: 40px 0;
 }
