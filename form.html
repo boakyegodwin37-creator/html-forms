@@ -8,14 +8,14 @@
 </head>
 <body>
     
-    <form action="index.php" method="POST" enctype="multipart/form-data">
+    <form id="applicationForm" action="index.php" method="POST" enctype="multipart/form-data" novalidate>
 
 
     <fieldset>
         <legend>Applicant information</legend>
 
         <label for="firstname:">firstname:</label>
-        <input type="text" id="firstname:" name="firstname" placeholder="firstname" maxlength="15" required>
+        <input type="text" id="firstname:" name="firstname" placeholder="firstname" maxlength="15" >
 
         <label for="lastname:">lastname:</label>
         <input type="text" id="lastname:" name="lastname" placeholder="lastname" maxlength="15" required>
@@ -93,7 +93,7 @@
         <legend>Parent or guardian information</legend>
 
         <label for="parent-name:">Parent name:</label>
-        <input type="text" id="parent-name:" name="parent-name" placeholder="Parent name"  maxlength="15" required>
+        <input type="text" id="parent-name:" name="parent-name" placeholder="Parent name"  maxlength="15" >
 
         <label for="parent-lastname:">Parent lastname:</label>
         <input type="text" id="parent-lastname:" name="parent-lastname" placeholder="Parent lastname"  maxlength="15" required>
@@ -119,5 +119,6 @@
     <button type="submit">Submit</button>
 
 </form>
+<script src="script.js"></script>
 </body>
 </html>
